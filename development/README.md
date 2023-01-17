@@ -19,6 +19,7 @@ Clone and change directory to frappe_docker directory
 
 ```shell
 git clone https://github.com/frappe/frappe_docker.git
+git clone https://github.com/Grintsys/frappe_docker.git
 cd frappe_docker
 ```
 
