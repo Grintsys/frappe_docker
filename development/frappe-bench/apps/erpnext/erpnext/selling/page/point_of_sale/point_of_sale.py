@@ -170,7 +170,7 @@ def get_isv(item):
 
 	# Cargar el JSON
 	data = json.loads(item)
-	amountItem = data.get("amount")
+	amountIt = data.get("amount")
 
 	item_taxes = frappe.get_all("Item Tax", ['name', "item_tax_template"], filters = {"parent": data.get("item_code")})
 	if len(item_taxes) >0:
@@ -191,7 +191,7 @@ def get_isv(item):
 						taxed_sales18 += data.get("amount")/1.18
 						taxed18 += data.get("amount") - (data.get("amount")/1.18)
 	
-	return taxed15, taxed18, taxed_sales15, taxed_sales18, amountItem
+	return taxed15, taxed18, taxed_sales15, taxed_sales18, amountIt
 
 
 def get_item_group_condition(pos_profile):

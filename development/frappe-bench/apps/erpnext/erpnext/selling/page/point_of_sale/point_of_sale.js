@@ -2370,17 +2370,17 @@ class Payment {
 			let totalTaxed15 = 0;
 			let totalTaxed18 = 0;
 			let total_without_taxes = 0;
-			let amountTotal = 0;
+			let totalAmount = 0;
 			debugger
 			results.forEach((result) => {
 				totalTaxedSales15 += result.taxed_sales15;
 				totalTaxedSales18 += result.taxed_sales18;
 				totalTaxed15 += result.taxed15;
 				totalTaxed18 += result.taxed18;
-				amountTotal += result.amount;
+				totalAmount += result.amount;
 			});
 			
-			total_without_taxes = amountTotal - totalTaxed15 - totalTaxed18;
+			total_without_taxes = totalAmount - totalTaxed15 - totalTaxed18;
 
 			this.dialog.set_value("taxed_sales15", totalTaxedSales15);
 			this.dialog.set_value("taxed_sales18", totalTaxedSales18);
