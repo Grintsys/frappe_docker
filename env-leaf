@@ -1,0 +1,6 @@
+MARIADB_HOST=mariadb
+MYSQL_ROOT_PASSWORD=admin
+DB_ROOT_USER=root
+SITE_NAME=leaf.localhost
+ADMIN_PASSWORD=admin
+INSTALL_APPS=leaf_develop,erpnext
